@@ -95,8 +95,8 @@ See where every naira of a (fictional) state budget went. Allocations, contracto
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<a href="https://github.com/Shuwabel/surprise-studio"><img src="assets/card-surprise.svg" alt="Surprise Studio" width="49%" align="right"></a>
+<td width="50%" valign="top">
+<a href="https://github.com/Shuwabel/surprise-studio"><img src="assets/card-surprise.svg" alt="Surprise Studio"></a>
 
 ### Surprise Studio
 A no-code page maker for birthdays, invitations and Girlfriend's Day. Six templates, ten block types you can drag around, eight themes with contrast checks, a hundred steps of undo, and the finished page exports as one self-contained HTML file.
@@ -104,6 +104,16 @@ A no-code page maker for birthdays, invitations and Girlfriend's Day. Six templa
 `Vite` `React` `TypeScript` `IndexedDB` `Vitest`
 
 [**Code ↗**](https://github.com/Shuwabel/surprise-studio)
+</td>
+<td width="50%" valign="top">
+<a href="https://up-nepa-kappa.vercel.app"><img src="assets/card-upnepa.svg" alt="Up NEPA live site"></a>
+
+### Up NEPA
+Is there light at home, since when, and what did it cost? A power monitor that draws the day as a louvre window, one slat per hour, and tells a real outage from a dropped internet connection. Cut the light and see.
+
+`Next.js 16` `React 19` `TypeScript` `Postgres` `Web Push`
+
+[**Open it ↗**](https://up-nepa-kappa.vercel.app) · [Code](https://github.com/Shuwabel/up-nepa)
 </td>
 </tr>
 </table>

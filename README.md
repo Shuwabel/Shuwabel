@@ -106,14 +106,14 @@ A no-code page maker for birthdays, invitations and Girlfriend's Day. Six templa
 [**Code ↗**](https://github.com/Shuwabel/surprise-studio)
 </td>
 <td width="50%" valign="top">
-<a href="https://up-nepa-kappa.vercel.app"><img src="assets/card-upnepa.svg" alt="Up NEPA live site"></a>
+<a href="https://hours-of-light.vercel.app"><img src="assets/card-hours-of-light.svg" alt="Hours of Light live site"></a>
 
-### Up NEPA
-How many hours of light does an area in Nigeria really get, and is that what it is billed for? Search 73,000 real places, from states down to estates, on a map built like a louvre window. Real feeders, bands and prices; the homes are generated. Add your own home and cut the light.
+### Hours of Light
+How many hours of light does an area in Nigeria really get, and is that what it is billed for? Search 73,000 real places, from states down to estates, on a map built like a louvre window. Real feeders, bands and prices; the homes are generated. See who has light now, or add your own home and cut the light.
 
 `Next.js 16` `React 19` `TypeScript` `Postgres` `Web Push`
 
-[**Open it ↗**](https://up-nepa-kappa.vercel.app) · [Code](https://github.com/Shuwabel/up-nepa)
+[**Open it ↗**](https://hours-of-light.vercel.app) · [Code](https://github.com/Shuwabel/hours-of-light)
 </td>
 </tr>
 </table>

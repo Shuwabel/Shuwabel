@@ -109,7 +109,7 @@ A no-code page maker for birthdays, invitations and Girlfriend's Day. Six templa
 <a href="https://up-nepa-kappa.vercel.app"><img src="assets/card-upnepa.svg" alt="Up NEPA live site"></a>
 
 ### Up NEPA
-Is there light at home, since when, and what did it cost? A power monitor that draws the day as a louvre window, one slat per hour, and tells a real outage from a dropped internet connection. Cut the light and see.
+How many hours of light does an area in Nigeria really get, and is that what it is billed for? Search 73,000 real places, from states down to estates, on a map built like a louvre window. Real feeders, bands and prices; the homes are generated. Add your own home and cut the light.
 
 `Next.js 16` `React 19` `TypeScript` `Postgres` `Web Push`
 
